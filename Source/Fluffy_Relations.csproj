@@ -8,9 +8,8 @@
         <Copyright>Copyright © 2016-2021</Copyright>
         <OutputPath>..\Assemblies\</OutputPath>
         <DebugType>portable</DebugType>
-        <PostBuildEvent>mod update</PostBuildEvent>
     </PropertyGroup>
     <ItemGroup>
-        <PackageReference Include="Krafs.Rimworld.Ref" Version="1.5.4034-beta" />
+        <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4535" />
     </ItemGroup>
 </Project>

@@ -14,7 +14,12 @@ namespace Fluffy_Relations {
             _ = GetSettings<Settings>();
 
             // init textures
-            LongEventHandler.QueueLongEvent(Resources.CacheBaseTextures, "FluffyRelations.Initialize", false, null);
+            LongEventHandler.QueueLongEvent(
+                () => Resources.CacheBaseTextures(), 
+                "FluffyRelations.Initialize", 
+                false, 
+                null
+            );
         }
 
         #endregion Constructors
