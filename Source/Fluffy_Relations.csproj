@@ -6,7 +6,7 @@
         <AssemblyTitle>Fluffy_Relations</AssemblyTitle>
         <Product>Fluffy_Relations</Product>
         <Copyright>Copyright © 2016-2021</Copyright>
-        <OutputPath>..\Assemblies\</OutputPath>
+        <OutputPath>..\1.6\Assemblies\</OutputPath>
         <DebugType>portable</DebugType>
     </PropertyGroup>
     <ItemGroup>
