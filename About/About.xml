@@ -5,6 +5,7 @@
         <packageId>Fluffy.FluffyRelations</packageId>
         <supportedVersions>
                 <li>1.6</li>
+                <li>1.7</li>
         </supportedVersions>
         <description>
                 This is a continuation of Relations Tab by Fluffy https://steamcommunity.com/sharedfiles/filedetails/?id=709317151
@@ -35,8 +36,6 @@
                         - Some mods (noticably, the Zabrak faction) change pawn rendering in such a
                         way that it breaks the relations tab. I'm looking for the root cause of
                         this.
-                        - Soft incompatibility with More Faction Interaction (Continued)  https://steamcommunity.com/sharedfiles/filedetails/?id=2379076640
-
 
                 &lt;size=24&gt;Contributors&lt;/size&gt;
                 

@@ -1,15 +1,19 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
-        <TargetFramework>net472</TargetFramework>
-        <LangVersion>9.0</LangVersion>
+        <TargetFramework>net10.0</TargetFramework>
         <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
         <AssemblyTitle>Fluffy_Relations</AssemblyTitle>
         <Product>Fluffy_Relations</Product>
         <Copyright>Copyright © 2016-2025</Copyright>
         <OutputPath>..\Assemblies\</OutputPath>
         <DebugType>portable</DebugType>
+        <Configurations>Debug;Release</Configurations>
+        <NuGetAuditMode>all</NuGetAuditMode>
+        <OutputType>Library</OutputType>
+        <EnforceCodeStyleInBuild>True</EnforceCodeStyleInBuild>
+        <EnableNETAnalyzers>True</EnableNETAnalyzers>
     </PropertyGroup>
     <ItemGroup>
-        <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4566" />
+        <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5041" />
     </ItemGroup>
 </Project>
